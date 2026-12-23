@@ -1,6 +1,6 @@
 # Bookmarks + URL Shortener API
 
-_An [API](https://bookmarks-urlshortner-api.herokuapp.com) to create and manage bookmarks with a URL shortening service <br/>_
+_An API to create and manage bookmarks with a URL shortening service <br/>_
 <br/>
 
 
