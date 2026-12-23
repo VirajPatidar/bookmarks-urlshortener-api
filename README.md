@@ -1,9 +1,7 @@
 # Bookmarks + URL Shortener API
 
 _An [API](https://bookmarks-urlshortner-api.herokuapp.com) to create and manage bookmarks with a URL shortening service <br/>_
-
-
-**Link to the API docs:** [https://bookmarks-urlshortener-api.up.railway.app/](https://bookmarks-urlshortener-api.up.railway.app/) <br/>
+<br/>
 
 
 ### Tech Stack ###
